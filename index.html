@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch Pay Pannel | Join on Telegram</title>
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1971670680873161');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1971670680873161&ev=PageView&noscript=1"
+      alt="" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #0a0d10;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Main Dark Charcoal Card */
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background-color: #14181c;
+      border: 1px solid #262c32;
+      border-radius: 24px;
+      padding: 40px 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 1px rgba(255, 255, 255, 0.05) inset;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Outer Subtle Ring around Avatar */
+    .avatar-ring {
+      width: 116px;
+      height: 116px;
+      border-radius: 50%;
+      border: 1px solid #22272c;
+      background-color: #111519;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Circular Logo Container */
+    .avatar {
+      position: relative;
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #1a2026;
+    }
+
+    /* Soft Blurred Multi-Color Bokeh Background */
+    .avatar-bokeh {
+      position: absolute;
+      inset: -14px;
+      background:
+        radial-gradient(circle at 22% 28%, rgba(249, 115, 22, 0.85) 0%, transparent 45%),
+        radial-gradient(circle at 78% 26%, rgba(59, 130, 246, 0.9) 0%, transparent 48%),
+        radial-gradient(circle at 30% 78%, rgba(34, 197, 94, 0.85) 0%, transparent 46%),
+        radial-gradient(circle at 74% 76%, rgba(168, 85, 247, 0.8) 0%, transparent 46%),
+        radial-gradient(circle at 50% 50%, rgba(234, 179, 8, 0.65) 0%, transparent 55%),
+        #1e252c;
+      filter: blur(10px) saturate(1.15);
+      transform: scale(1.08);
+    }
+
+    /* Crisp Centered Logo Text */
+    .avatar-text {
+      position: relative;
+      z-index: 1;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      text-transform: uppercase;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.75);
+      user-select: none;
+    }
+
+    /* Title */
+    .title {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    /* Subscriber Pill Badge */
+    .subscriber-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #22272b;
+      border: 1px solid #2e353b;
+      border-radius: 9999px;
+      padding: 6px 14px;
+      font-size: 13.5px;
+      margin-bottom: 22px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #22c55e;
+      box-shadow: 0 0 8px rgba(34, 197, 94, 0.65);
+      flex-shrink: 0;
+    }
+
+    .sub-count {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .sub-label {
+      font-weight: 400;
+      color: #a3adb8;
+    }
+
+    /* Description Text */
+    .description {
+      font-size: 15px;
+      line-height: 1.55;
+      color: #c5ccd3;
+      max-width: 310px;
+      margin-bottom: 26px;
+    }
+
+    /* Primary Telegram CTA Button */
+    .cta-button {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: #2499d4;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 15px 20px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 26px -6px rgba(36, 153, 212, 0.52);
+      transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #1f8ac0;
+      box-shadow: 0 14px 30px -6px rgba(36, 153, 212, 0.62);
+    }
+
+    .cta-button:active {
+      transform: scale(0.985);
+    }
+
+    .cta-icon {
+      width: 20px;
+      height: 20px;
+      fill: #ffffff;
+      flex-shrink: 0;
+    }
+
+    /* Footer Note */
+    .footer-note {
+      margin-top: 16px;
+      font-size: 14px;
+      color: #8b949e;
+    }
+
+    @media (max-width: 400px) {
+      .card {
+        padding: 34px 22px;
+      }
+      .title {
+        font-size: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card" role="main">
+    <!-- Top Circular Avatar / Logo -->
+    <div class="avatar-ring">
+      <div class="avatar">
+        <!--
+          To use a real image logo instead of the bokeh gradient background:
+          Replace the two elements below with:
+          <img src="YOUR_LOGO_URL.jpg" alt="Watch Pay Pannel" style="width:100%;height:100%;object-fit:cover;" />
+        -->
+        <div class="avatar-bokeh" aria-hidden="true"></div>
+        <span class="avatar-text">WATCH PAY</span>
+      </div>
+    </div>
+
+    <!-- Title -->
+    <h1 class="title">Watch Pay Pannel</h1>
+
+    <!-- Subscriber Pill Badge -->
+    <div class="subscriber-pill" aria-label="25,777 subscribers">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span><span class="sub-count">25,777</span> <span class="sub-label">subscribers</span></span>
+    </div>
+
+    <!-- Description Text -->
+    <p class="description">
+      Join our community on Telegram and get every update delivered straight to your phone.
+    </p>
+
+    <!-- Primary CTA Button -->
+    <a
+      href="https://t.me/+6k3ZFRQUvz01NGI1"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="cta-button"
+      onclick="trackTelegramLead()"
+    >
+      <svg class="cta-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21.93 3.25a.75.75 0 0 0-.82-.11L2.5 11.44a.75.75 0 0 0 .06 1.4l4.7 1.65 1.77 5.5a.75.75 0 0 0 1.24.31l2.7-2.66 4.78 3.5a.75.75 0 0 0 1.18-.44l3.15-16.65a.75.75 0 0 0-.15-.8zM9.2 13.78l8.15-6.13-6.64 7.57-.26 3.1-1.25-4.54z"/>
+      </svg>
+      <span>Join on Telegram</span>
+    </a>
+
+    <!-- Footer Note -->
+    <p class="footer-note">Opens in the Telegram app</p>
+  </main>
+
+  <script>
+    // Fire Meta Pixel 'Lead' event when the Join on Telegram button is clicked
+    function trackTelegramLead() {
+      try {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Lead', {
+            content_name: 'Watch Pay Pannel Telegram Join'
+          });
+        }
+      } catch (err) {
+        console.warn('Meta Pixel Lead event could not be fired:', err);
+      }
+    }
+  </script>
+</body>
+</html>
